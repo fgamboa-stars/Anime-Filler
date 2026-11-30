@@ -23,6 +23,8 @@ export function supabaseEnabled(): boolean {
   return Boolean(URL_ && KEY);
 }
 
+type DatasetEpisodeRow = { number: number; title: string; type: EpisodeType; arc: string };
+
 interface DatasetRow {
   slug: string;
   anilist_id: number;
@@ -34,7 +36,7 @@ interface DatasetRow {
   season_label: string | null;
   franchise_order: number | null;
   updated_at: string;
-  episodes: { number: number; title: string; type: EpisodeType; arc: string }[];
+  episodes: DatasetEpisodeRow[];
 }
 
 /** Map a database row (with embedded episodes) to the dataset shape the app already uses. */
@@ -58,21 +60,40 @@ export function rowToDataset(row: DatasetRow): FillerDataset {
   };
 }
 
+/** Supabase's API returns at most this many rows per request, embedded rows included. */
+const PAGE_ROWS = 1000;
+
 /** Fetch one guide with its episodes. Resolves null when the slug isn't in the database. */
 export async function fetchDatasetFromSupabase(slug: string, signal?: AbortSignal): Promise<FillerDataset | null> {
   if (!URL_ || !KEY) throw new Error('Supabase is not configured');
-  const params = new URLSearchParams({
+  const headers = { apikey: KEY, Authorization: `Bearer ${KEY}`, Accept: 'application/json' };
+  const get = async <T,>(path: string, params: Record<string, string>): Promise<T> => {
+    const res = await fetch(`${URL_}/rest/v1/${path}?${new URLSearchParams(params)}`, { headers, signal });
+    if (!res.ok) throw new Error(`Supabase responded ${res.status}`);
+    return (await res.json()) as T;
+  };
+  const rows = await get<DatasetRow[]>('datasets', {
     select: '*,episodes(number,title,type,arc)',
     slug: `eq.${slug}`,
+    'episodes.order': 'number.asc',
     limit: '1',
   });
-  const res = await fetch(`${URL_}/rest/v1/datasets?${params}`, {
-    headers: { apikey: KEY, Authorization: `Bearer ${KEY}`, Accept: 'application/json' },
-    signal,
-  });
-  if (!res.ok) throw new Error(`Supabase responded ${res.status}`);
-  const rows = (await res.json()) as DatasetRow[];
-  return rows[0] ? rowToDataset(rows[0]) : null;
+  const row = rows[0];
+  if (!row) return null;
+  // Long-running shows (One Piece, Detective Conan) have more episodes than one response holds.
+  const episodes = [...(row.episodes ?? [])];
+  while (episodes.length < row.total_episodes && episodes.length % PAGE_ROWS === 0 && episodes.length > 0) {
+    const page = await get<DatasetEpisodeRow[]>('episodes', {
+      select: 'number,title,type,arc',
+      dataset_slug: `eq.${slug}`,
+      order: 'number.asc',
+      offset: String(episodes.length),
+      limit: String(PAGE_ROWS),
+    });
+    if (!page.length) break;
+    episodes.push(...page);
+  }
+  return rowToDataset({ ...row, episodes });
 }
 
 interface CatalogRow {
