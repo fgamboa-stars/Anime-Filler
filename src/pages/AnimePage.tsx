@@ -29,6 +29,7 @@ import { usePreferencesStore } from '@/store/preferencesStore';
 import { useProgressStore } from '@/store/progressStore';
 import type { CatalogEntry, PreparedDataset } from '@/types';
 import { cn } from '@/utils/cn';
+import { episodeWatchLinks } from '@/utils/streaming';
 import NotFoundPage from './NotFoundPage';
 
 export default function AnimePage() {
@@ -76,7 +77,7 @@ export default function AnimePage() {
               {describeError(dataset.error)}
             </StateMessage>
           ) : dataset.data ? (
-            <FillerGuide dataset={dataset.data} aired={airedEpisodes(media)} />
+            <FillerGuide dataset={dataset.data} aired={airedEpisodes(media)} media={media} />
           ) : (
             <GuideSkeleton />
           )
@@ -190,7 +191,7 @@ const TABS: { view: AnimeView; label: string }[] = [
   { view: 'arcs', label: 'Arcs' },
 ];
 
-function FillerGuide({ dataset, aired }: { dataset: PreparedDataset; aired: number | null }) {
+function FillerGuide({ dataset, aired, media }: { dataset: PreparedDataset; aired: number | null; media: MediaDetail | null }) {
   const { filters, view, setFilters, setView, resetFilters } = useEpisodeFilters(dataset.slug);
   const location = useLocation();
   const navigate = useNavigate();
@@ -201,6 +202,7 @@ function FillerGuide({ dataset, aired }: { dataset: PreparedDataset; aired: numb
   const hideTitles = usePreferencesStore((s) => s.hideEpisodeTitles);
 
   const watched = useMemo(() => new Set(watchedList ?? []), [watchedList]);
+  const episodeLinks = useMemo(() => episodeWatchLinks(media, dataset.episodes), [media, dataset.episodes]);
   const meta = useMemo(() => ({ title: dataset.title, totalEpisodes: dataset.episodes.length }), [dataset]);
   const visible = useMemo(() => filterEpisodes(dataset.episodes, filters, watched), [dataset.episodes, filters, watched]);
   const arc = filters.arc ? (dataset.arcs.find((a) => a.slug === filters.arc) ?? null) : null;
@@ -318,6 +320,7 @@ function FillerGuide({ dataset, aired }: { dataset: PreparedDataset; aired: numb
               onMarkUpTo={onMarkUpTo}
               onArcClick={onArcClick}
               focusEpisode={focusEpisode}
+              watchLinks={episodeLinks}
             />
           ) : (
             <StateMessage

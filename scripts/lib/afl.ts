@@ -6,6 +6,7 @@
  * scripts/lib/sources.ts.
  */
 import type { EpisodeType } from '../../src/types/index.ts';
+import { episodeTitlesMatch, titleWords } from '../../src/utils/titleWords.ts';
 import { normalizeType } from './importer.ts';
 
 export const AFL_ORIGIN = 'https://www.animefillerlist.com';
@@ -82,18 +83,6 @@ export function searchTermsFor(name: string): string[] {
   return [...new Set(terms.map((t) => t.trim()).filter(Boolean))];
 }
 
-const TITLE_STOPWORDS = new Set(['the', 'a', 'of', 'no', 'wa', 'to', 'ni', 'ga', 'wo', 'and', 'season', 'tv']);
-
-function titleWords(title: string): string[] {
-  return title
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/ou/g, 'o')
-    .replace(/uu/g, 'u')
-    .split(/[^a-z0-9]+/)
-    .filter((w) => w && !TITLE_STOPWORDS.has(w));
-}
 
 /**
  * Share of the AnimeFillerList name's words (0–1) found in the best of `titles`, using
@@ -222,14 +211,7 @@ export function parseStreamingTitles(titles: string[]): Map<number, string> {
   return new Map(parsed.map(([n, t]) => [n - start + 1, t]));
 }
 
-/** Whether two titles of the same episode plausibly match (shared words, either direction). */
-export function episodeTitlesMatch(a: string, b: string): boolean {
-  const wa = titleWords(a);
-  const wb = new Set(titleWords(b));
-  if (!wa.length || !wb.size) return false;
-  const shared = new Set(wa.filter((w) => wb.has(w))).size;
-  return shared / Math.min(new Set(wa).size, wb.size) >= 0.5;
-}
+export { episodeTitlesMatch };
 
 export type SplitVerdict =
   | { status: 'ok' | 'unclear'; compared: number; matched: number }
