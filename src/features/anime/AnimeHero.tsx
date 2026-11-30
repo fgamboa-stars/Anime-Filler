@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { ExternalLink, Star, Users } from 'lucide-react';
+import { ExternalLink, Play, Star, Users } from 'lucide-react';
 import { Poster } from '@/components/Poster';
 import { Skeleton } from '@/components/ui/skeleton';
 import { FillerAvailabilityBadge } from '@/components/FillerAvailabilityBadge';
 import { cleanDescription, displayTitle, formatDate, formatFormat, formatSeason, formatStatus, type MediaDetail } from '@/services/anilist';
 import type { CatalogEntry } from '@/types';
+import { watchLinks } from '@/utils/streaming';
 
 interface AnimeHeroProps {
   media: MediaDetail | null;
@@ -180,6 +181,8 @@ export function AnimeHero({ media, catalog, loading, children }: AnimeHeroProps)
           </dl>
         )}
 
+        <WhereToWatch media={media} />
+
         {media?.siteUrl && (
           <p className="mt-3 text-xs text-muted-foreground">
             Anime information is provided by{' '}
@@ -196,6 +199,35 @@ export function AnimeHero({ media, catalog, loading, children }: AnimeHeroProps)
 
         {children}
       </div>
+    </section>
+  );
+}
+
+function WhereToWatch({ media }: { media: MediaDetail | null }) {
+  const links = watchLinks(media);
+  if (!links.length) return null;
+  return (
+    <section aria-labelledby="where-to-watch" className="mt-6">
+      <h2 id="where-to-watch" className="text-sm font-bold">
+        Where to watch
+      </h2>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {links.map((l) => (
+          <li key={l.site}>
+            <a
+              href={l.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-9 items-center gap-1.5 border-2 border-edge bg-surface px-3 text-sm font-bold transition-colors hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              <Play className="size-3.5" aria-hidden />
+              {l.site}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-xs text-muted-foreground">Official services listed on AniList. What’s available depends on your country.</p>
     </section>
   );
 }

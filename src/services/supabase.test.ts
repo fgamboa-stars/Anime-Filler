@@ -121,3 +121,36 @@ describe('live guide list', () => {
     expect(ds.findCatalogBySlug('naruto')).toBeDefined();
   });
 });
+
+describe('long guides', () => {
+  beforeEach(() => {
+    vi.resetModules();
+    vi.stubEnv('VITE_SUPABASE_URL', 'https://demo.supabase.co/');
+    vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'anon-key');
+  });
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.unstubAllGlobals();
+  });
+
+  it('fetches episodes past the first 1,000 in pages', async () => {
+    const ep = (n: number) => ({ number: n, title: `E${n}`, type: 'CANON', arc: 'A' });
+    const base = {
+      slug: 'one-piece', anilist_id: 21, title: 'One Piece', alternative_titles: [], total_episodes: 1168, source: null,
+      franchise: null, season_label: null, franchise_order: null, updated_at: '2026-01-01T00:00:00Z',
+    };
+    const first = Array.from({ length: 1000 }, (_, i) => ep(i + 1));
+    const rest = Array.from({ length: 168 }, (_, i) => ep(i + 1001));
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify([{ ...base, episodes: first }]), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify(rest), { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+    const { fetchDatasetFromSupabase } = await import('./supabase');
+    const ds = await fetchDatasetFromSupabase('one-piece');
+    expect(ds?.episodes).toHaveLength(1168);
+    expect(ds?.episodes.at(-1)?.number).toBe(1168);
+    expect(fetchMock.mock.calls[1][0]).toContain('/rest/v1/episodes?');
+    expect(fetchMock.mock.calls[1][0]).toContain('offset=1000');
+  });
+});

@@ -1,10 +1,11 @@
 import { memo, useState } from 'react';
-import { Check, ChevronsUp } from 'lucide-react';
+import { Check, ChevronsUp, Play } from 'lucide-react';
 import { EpisodeTypeBadge, TYPE_COLOR_CLASS } from '@/components/EpisodeTypeBadge';
 import { Button } from '@/components/ui/button';
 import { Window } from '@/components/retro/Window';
 import type { Episode } from '@/types';
 import { cn } from '@/utils/cn';
+import type { WatchLink } from '@/utils/streaming';
 
 interface EpisodeListProps {
   episodes: Episode[];
@@ -15,11 +16,13 @@ interface EpisodeListProps {
   onArcClick: (arcSlug: string) => void;
   /** Episode targeted by the URL hash (#ep-412); the list renders far enough to include it. */
   focusEpisode?: number | null;
+  /** Direct links to watch an episode, by episode number. */
+  watchLinks?: ReadonlyMap<number, WatchLink>;
 }
 
 const PAGE = 100;
 
-export function EpisodeList({ episodes, watched, hideTitles, onToggle, onMarkUpTo, onArcClick, focusEpisode }: EpisodeListProps) {
+export function EpisodeList({ episodes, watched, hideTitles, onToggle, onMarkUpTo, onArcClick, focusEpisode, watchLinks }: EpisodeListProps) {
   const [limit, setLimit] = useState(PAGE);
   const hashIndex = focusEpisode ? episodes.findIndex((e) => e.number === focusEpisode) : -1;
   const shown = episodes.slice(0, Math.max(limit, hashIndex + 20));
@@ -37,6 +40,7 @@ export function EpisodeList({ episodes, watched, hideTitles, onToggle, onMarkUpT
               onToggle={onToggle}
               onMarkUpTo={onMarkUpTo}
               onArcClick={onArcClick}
+              watchLink={watchLinks?.get(ep.number)}
               showArc={i === 0 || shown[i - 1].arcSlug !== ep.arcSlug}
             />
           ))}
@@ -58,12 +62,13 @@ interface RowProps {
   watched: boolean;
   hideTitle: boolean;
   showArc: boolean;
+  watchLink?: WatchLink;
   onToggle: (n: number) => void;
   onMarkUpTo: (n: number) => void;
   onArcClick: (slug: string) => void;
 }
 
-const EpisodeRow = memo(function EpisodeRow({ ep, watched, hideTitle, showArc, onToggle, onMarkUpTo, onArcClick }: RowProps) {
+const EpisodeRow = memo(function EpisodeRow({ ep, watched, hideTitle, showArc, watchLink, onToggle, onMarkUpTo, onArcClick }: RowProps) {
   const checkboxId = `watched-${ep.number}`;
   return (
     <li
@@ -122,6 +127,18 @@ const EpisodeRow = memo(function EpisodeRow({ ep, watched, hideTitle, showArc, o
         )}
       </div>
       <EpisodeTypeBadge type={ep.type} compact className="shrink-0 px-1.5 py-1 sm:px-2.5 sm:py-0.5" />
+      {watchLink && (
+        <a
+          href={watchLink.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex size-8 shrink-0 items-center justify-center text-subtle-foreground transition-colors hover:bg-foreground hover:text-background group-hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          aria-label={`Watch episode ${ep.number} on ${watchLink.site} (opens in a new tab)`}
+          title={`Watch on ${watchLink.site}`}
+        >
+          <Play className="size-4" aria-hidden />
+        </a>
+      )}
       <Button
         variant="ghost"
         size="icon-sm"

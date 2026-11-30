@@ -48,6 +48,10 @@ export interface MediaDetail extends MediaSummary {
   siteUrl: string | null;
   duration: number | null;
   nextAiringEpisode: { episode: number } | null;
+  /** Official sites, socials and streaming services. Missing in responses cached before this field was added. */
+  externalLinks?: { site: string; url: string | null; type: string | null }[] | null;
+  /** Per-episode links on streaming services ("Episode 3 - Title"). Often partial. */
+  streamingEpisodes?: { title: string | null; url: string | null; site: string | null }[] | null;
 }
 
 export type AniListErrorKind = 'rate-limit' | 'network' | 'not-found' | 'server' | 'bad-response';
@@ -102,6 +106,8 @@ const DETAIL_FIELDS = `
   coverImage { extraLarge large medium color }
   siteUrl
   nextAiringEpisode { episode }
+  externalLinks { site url type }
+  streamingEpisodes { title url site }
 `;
 
 // ── Rate limiting ──────────────────────────────────────────────────────────
@@ -304,7 +310,7 @@ export async function getAnimeDetail(id: number, { signal }: { signal?: AbortSig
   const data = await anilistRequest<{ Media: MediaDetail | null }>(
     `query ($id: Int) { Media(id: $id, type: ANIME) { ${DETAIL_FIELDS} } }`,
     { id },
-    { signal, cacheKey: `media:${id}`, ttl: 12 * HOUR },
+    { signal, cacheKey: `media:v2:${id}`, ttl: 12 * HOUR },
   );
   if (!data.Media) throw new AniListError('not-found', 'AniList has no anime with that ID', 404);
   remember([data.Media]);
