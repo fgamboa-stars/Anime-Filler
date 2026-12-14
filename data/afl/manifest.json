@@ -205,7 +205,7 @@
     {
       "afl": "angel-beats",
       "name": "Angel Beats!",
-      "checkedAt": "2026-11-24T18:06:13.514Z",
+      "checkedAt": "2026-12-07T23:00:08.652Z",
       "status": "skipped",
       "episodes": 16,
       "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 16"
@@ -357,7 +357,7 @@
     {
       "afl": "berserk-2016",
       "name": "Berserk (2016)",
-      "checkedAt": "2026-11-24T18:06:23.516Z",
+      "checkedAt": "2026-12-07T23:00:18.748Z",
       "status": "skipped",
       "episodes": 24,
       "reason": "already matched to AnimeFillerList \"Berserk (Berserk Kenpuden)\""
@@ -382,7 +382,7 @@
     {
       "afl": "berserk-golden-age-arc",
       "name": "Berserk: The Golden Age Arc",
-      "checkedAt": "2026-11-24T18:06:33.594Z",
+      "checkedAt": "2026-12-07T23:00:28.714Z",
       "status": "skipped",
       "episodes": 3,
       "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 3"
@@ -390,7 +390,7 @@
     {
       "afl": "berserk-golden-age-arc-memorial-edition",
       "name": "Berserk: The Golden Age Arc - Memorial Edition",
-      "checkedAt": "2026-11-24T18:06:43.506Z",
+      "checkedAt": "2026-12-07T23:00:38.725Z",
       "status": "skipped",
       "episodes": 6,
       "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 6"
@@ -398,7 +398,7 @@
     {
       "afl": "beyblade-burst-god",
       "name": "Beyblade Burst Evolution",
-      "checkedAt": "2026-11-24T18:07:00.009Z",
+      "checkedAt": "2026-12-07T23:00:53.688Z",
       "status": "skipped",
       "episodes": 1,
       "reason": "AniList seasons add up to 51 episodes, AnimeFillerList lists 1"
@@ -440,7 +440,7 @@
     {
       "afl": "beyblade-x",
       "name": "Beyblade X",
-      "checkedAt": "2026-11-24T18:07:14.051Z",
+      "checkedAt": "2026-12-07T23:00:58.766Z",
       "status": "skipped",
       "episodes": 40,
       "reason": "AniList has no episode count for 165159"
@@ -448,7 +448,7 @@
     {
       "afl": "black-butler",
       "name": "Black Butler (Kuroshitsuji)",
-      "checkedAt": "2026-11-24T18:07:25.918Z",
+      "checkedAt": "2026-12-07T23:01:11.145Z",
       "status": "skipped",
       "episodes": 46,
       "reason": "AniList seasons add up to 36 episodes, AnimeFillerList lists 46"
@@ -463,7 +463,7 @@
     {
       "afl": "black-cat",
       "name": "Black Cat",
-      "checkedAt": "2026-11-24T18:07:33.570Z",
+      "checkedAt": "2026-12-07T23:01:18.719Z",
       "status": "skipped",
       "episodes": 24,
       "reason": "AniList seasons add up to 23 episodes, AnimeFillerList lists 24"
@@ -493,7 +493,7 @@
     {
       "afl": "black-lagoon",
       "name": "Black Lagoon",
-      "checkedAt": "2026-11-24T18:07:43.540Z",
+      "checkedAt": "2026-12-07T23:01:28.647Z",
       "status": "skipped",
       "episodes": 29,
       "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 29"
@@ -621,7 +621,7 @@
     {
       "afl": "boruto-naruto-next-generations-definitive-filler-list",
       "name": "Boruto: Naruto Next Generations (Definitive)",
-      "checkedAt": "2026-11-24T18:07:53.385Z",
+      "checkedAt": "2026-12-07T23:01:38.511Z",
       "status": "skipped",
       "episodes": 293,
       "reason": "episode numbers are not a clean 1…n list"
@@ -646,7 +646,7 @@
     {
       "afl": "bungo-stray-dogs",
       "name": "Bungo Stray Dogs",
-      "checkedAt": "2026-11-24T18:08:03.559Z",
+      "checkedAt": "2026-12-07T23:01:48.656Z",
       "status": "skipped",
       "episodes": 61,
       "reason": "AniList seasons add up to 60 episodes, AnimeFillerList lists 61"
@@ -705,7 +705,7 @@
     {
       "afl": "cardcaptor-sakura",
       "name": "Cardcaptor Sakura",
-      "checkedAt": "2026-11-24T18:08:13.553Z",
+      "checkedAt": "2026-12-07T23:01:58.713Z",
       "status": "skipped",
       "episodes": 93,
       "reason": "AniList seasons add up to 70 episodes, AnimeFillerList lists 93"
@@ -713,7 +713,7 @@
     {
       "afl": "carnival-phantasm",
       "name": "Carnival Phantasm",
-      "checkedAt": "2026-11-24T18:08:23.585Z",
+      "checkedAt": "2026-12-07T23:02:08.676Z",
       "status": "skipped",
       "episodes": 12,
       "reason": "no AniList TV series found"
@@ -746,7 +746,7 @@
     {
       "afl": "clannad",
       "name": "Clannad",
-      "checkedAt": "2026-11-24T18:08:33.584Z",
+      "checkedAt": "2026-12-07T23:02:18.648Z",
       "status": "skipped",
       "episodes": 24,
       "reason": "AniList seasons add up to 47 episodes, AnimeFillerList lists 24"
@@ -754,7 +754,7 @@
     {
       "afl": "clannad-after-story",
       "name": "Clannad: After Story",
-      "checkedAt": "2026-11-24T18:08:43.592Z",
+      "checkedAt": "2026-12-07T23:02:28.649Z",
       "status": "skipped",
       "episodes": 25,
       "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 25"
@@ -825,7 +825,7 @@
     {
       "afl": "digimon-adventure-02",
       "name": "Code Geass: Akito the Exiled",
-      "checkedAt": "2026-11-24T18:08:53.725Z",
+      "checkedAt": "2026-12-07T23:02:38.761Z",
       "status": "skipped",
       "episodes": 5,
       "reason": "no AniList TV series found"
@@ -870,10 +870,10 @@
     {
       "afl": "cowboy-bebop",
       "name": "Cowboy Bebop",
-      "checkedAt": "2026-11-24T18:09:03.697Z",
+      "checkedAt": "2026-12-07T23:02:48.561Z",
       "status": "skipped",
       "episodes": 27,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 27"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "d-frag",
@@ -926,10 +926,10 @@
     {
       "afl": "dandadan",
       "name": "DAN DA DAN",
-      "checkedAt": "2026-11-24T18:09:13.575Z",
+      "checkedAt": "2026-12-07T23:02:58.588Z",
       "status": "skipped",
       "episodes": 3,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 3"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "darling-franxx",
@@ -951,10 +951,10 @@
     {
       "afl": "darwins-game",
       "name": "Darwin's Game",
-      "checkedAt": "2026-11-24T18:09:23.570Z",
+      "checkedAt": "2026-12-07T23:03:08.615Z",
       "status": "skipped",
       "episodes": 10,
-      "reason": "AniList seasons add up to 11 episodes, AnimeFillerList lists 10"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "deadman-wonderland",
@@ -984,10 +984,10 @@
     {
       "afl": "food-wars-second-plate-1",
       "name": "Death Note: Relight",
-      "checkedAt": "2026-11-24T18:09:33.613Z",
+      "checkedAt": "2026-12-07T23:03:18.571Z",
       "status": "skipped",
       "episodes": 2,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "death-parade",
@@ -1024,10 +1024,10 @@
     {
       "afl": "dennou-coil",
       "name": "Den-noh Coil",
-      "checkedAt": "2026-11-24T18:09:43.668Z",
+      "checkedAt": "2026-12-07T23:03:28.621Z",
       "status": "skipped",
       "episodes": 13,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 13"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "detective-conan",
@@ -1040,7 +1040,7 @@
     {
       "afl": "detective-school-q",
       "name": "Detective School Q (Tantei Gakuen Q)",
-      "checkedAt": "2026-11-24T18:10:03.527Z",
+      "checkedAt": "2026-12-07T23:03:38.657Z",
       "status": "skipped",
       "episodes": 25,
       "reason": "episode numbers are not a clean 1…n list"
@@ -1089,10 +1089,10 @@
     {
       "afl": "digimon-adventure-2020",
       "name": "Digimon Adventure:",
-      "checkedAt": "2026-11-24T18:10:13.662Z",
+      "checkedAt": "2026-12-07T23:03:48.686Z",
       "status": "skipped",
       "episodes": 23,
-      "reason": "AniList seasons add up to 67 episodes, AnimeFillerList lists 23"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "don%E2%80%99t-toy-me-miss-nagatoro",
@@ -1131,10 +1131,10 @@
     {
       "afl": "dororo",
       "name": "Dororo (2019)",
-      "checkedAt": "2026-11-24T18:10:38.075Z",
+      "checkedAt": "2026-12-07T23:03:58.577Z",
       "status": "skipped",
       "episodes": 15,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 15"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "dr-stone",
@@ -1207,7 +1207,7 @@
     {
       "afl": "dragon-ball-z-kai",
       "name": "Dragon Ball Z Kai",
-      "checkedAt": "2026-11-24T18:10:38.078Z",
+      "checkedAt": "2026-12-07T23:04:08.580Z",
       "status": "skipped",
       "episodes": 167,
       "reason": "episode numbers are not a clean 1…n list"
@@ -1215,10 +1215,10 @@
     {
       "afl": "dragon-quest-adventure-dai",
       "name": "DRAGON QUEST The Adventure of Dai (2020)",
-      "checkedAt": "2026-11-24T18:10:48.446Z",
+      "checkedAt": "2026-12-07T23:04:18.667Z",
       "status": "skipped",
       "episodes": 17,
-      "reason": "AniList seasons add up to 100 episodes, AnimeFillerList lists 17"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "drifters",
@@ -1240,10 +1240,10 @@
     {
       "afl": "durarara",
       "name": "DURARARA!!",
-      "checkedAt": "2026-11-24T18:10:53.773Z",
+      "checkedAt": "2026-12-07T23:04:28.664Z",
       "status": "skipped",
       "episodes": 61,
-      "reason": "AniList seasons add up to 60 episodes, AnimeFillerList lists 61"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "happy-go-lucky-days",
@@ -1416,10 +1416,10 @@
     {
       "afl": "fatekaleid-liner-prisma-illya",
       "name": "Fate/Kaleid Liner Prisma Illya",
-      "checkedAt": "2026-11-24T18:11:06.051Z",
+      "checkedAt": "2026-12-07T23:04:38.696Z",
       "status": "skipped",
       "episodes": 43,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 43"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "fatestay-night",
@@ -1441,7 +1441,7 @@
     {
       "afl": "fatestay-night-unlimited-blade-works",
       "name": "Fate/stay night [Unlimited Blade Works]",
-      "checkedAt": "2026-11-24T18:11:23.747Z",
+      "checkedAt": "2026-12-07T23:04:48.618Z",
       "status": "skipped",
       "episodes": 25,
       "seasons": [
@@ -1456,7 +1456,7 @@
           "episodes": 13
         }
       ],
-      "reason": "episode total matches, but the first season (Fate/Zero Season 2) has a different title"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "fate-zero",
@@ -1492,10 +1492,10 @@
     {
       "afl": "fist-of-the-blue-sky",
       "name": "Fist of the Blue Sky",
-      "checkedAt": "2026-11-24T18:11:48.442Z",
+      "checkedAt": "2026-12-07T23:04:58.717Z",
       "status": "skipped",
       "episodes": 26,
-      "reason": "AniList seasons add up to 131 episodes, AnimeFillerList lists 26"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "fist-of-the-blue-sky-regenesis",
@@ -1611,10 +1611,10 @@
     {
       "afl": "fruits-basket-2019",
       "name": "Fruits Basket (2019)",
-      "checkedAt": "2026-11-24T18:12:03.819Z",
+      "checkedAt": "2026-12-07T23:05:08.785Z",
       "status": "skipped",
       "episodes": 63,
-      "reason": "already matched to AnimeFillerList \"Fruits Basket (Furuba)\""
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "fruits-basket-2001",
@@ -1703,10 +1703,10 @@
     {
       "afl": "gachiakuta",
       "name": "Gachiakuta",
-      "checkedAt": "2026-11-24T18:12:13.623Z",
+      "checkedAt": "2026-12-07T23:05:18.628Z",
       "status": "skipped",
       "episodes": 2,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 2"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "gangsta",
@@ -1758,10 +1758,10 @@
     {
       "afl": "ghost-shell-arise",
       "name": "Ghost in the Shell: Arise",
-      "checkedAt": "2026-11-24T18:12:23.739Z",
+      "checkedAt": "2026-12-07T23:05:28.676Z",
       "status": "skipped",
       "episodes": 10,
-      "reason": "AniList seasons add up to 1 episodes, AnimeFillerList lists 10"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "digimon-tamers",
@@ -1773,10 +1773,10 @@
     {
       "afl": "ghost-shell-stand-alone-complex",
       "name": "Ghost In the Shell: Stand Alone Complex",
-      "checkedAt": "2026-11-24T18:12:33.732Z",
+      "checkedAt": "2026-12-07T23:05:38.649Z",
       "status": "skipped",
       "episodes": 53,
-      "reason": "AniList seasons add up to 52 episodes, AnimeFillerList lists 53"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "devilman-birth",
@@ -1936,26 +1936,26 @@
     {
       "afl": "hajime-no-ippo-champion-road",
       "name": "Hajime no Ippo: Champion Road",
-      "checkedAt": "2026-11-24T18:12:43.714Z",
+      "checkedAt": "2026-12-07T23:05:48.635Z",
       "status": "skipped",
       "episodes": 1,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "hajime-no-ippo-mashiba-vs-kimura-execution",
       "name": "Hajime no Ippo: Mashiba vs. Kimura - Execution",
-      "checkedAt": "2026-11-24T18:12:53.705Z",
+      "checkedAt": "2026-12-07T23:05:58.725Z",
       "status": "skipped",
       "episodes": 1,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "fighting-spirit",
       "name": "Hajime no Ippo: The Fighting! (Hajime no Ippo)",
-      "checkedAt": "2026-11-24T18:13:06.356Z",
+      "checkedAt": "2026-12-07T23:06:08.674Z",
       "status": "skipped",
       "episodes": 127,
-      "reason": "AniList seasons add up to 75 episodes, AnimeFillerList lists 127"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "hakyu-hoshin-engi",
@@ -2011,7 +2011,7 @@
     {
       "afl": "hayate-combat-butler",
       "name": "Hayate the Combat Butler (Hayate no Gotoku!)",
-      "checkedAt": "2026-11-24T18:13:13.610Z",
+      "checkedAt": "2026-12-07T23:06:18.636Z",
       "status": "skipped",
       "episodes": 35,
       "reason": "episode numbers are not a clean 1…n list"
@@ -2019,10 +2019,10 @@
     {
       "afl": "heavens-lost-property",
       "name": "Heaven's Lost Property",
-      "checkedAt": "2026-11-24T18:13:23.735Z",
+      "checkedAt": "2026-12-07T23:06:28.741Z",
       "status": "skipped",
       "episodes": 28,
-      "reason": "AniList seasons add up to 25 episodes, AnimeFillerList lists 28"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "hell-girl",
@@ -2096,34 +2096,34 @@
     {
       "afl": "hellsing-ultimate",
       "name": "Hellsing Ultimate",
-      "checkedAt": "2026-11-24T18:13:33.735Z",
+      "checkedAt": "2026-12-07T23:06:38.668Z",
       "status": "skipped",
       "episodes": 10,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "high-school-dxd",
       "name": "Highschool DxD",
-      "checkedAt": "2026-11-24T18:13:43.762Z",
+      "checkedAt": "2026-12-07T23:06:48.694Z",
       "status": "skipped",
       "episodes": 48,
-      "reason": "AniList seasons add up to 49 episodes, AnimeFillerList lists 48"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "highschoool-dead",
       "name": "Highschool of the Dead",
-      "checkedAt": "2026-11-24T18:13:53.787Z",
+      "checkedAt": "2026-12-07T23:06:58.691Z",
       "status": "skipped",
       "episodes": 13,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 13"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "when-they-cry",
       "name": "Higurashi: When They Cry (Higurashi no naku koro ni)",
-      "checkedAt": "2026-11-24T18:14:08.558Z",
+      "checkedAt": "2026-12-07T23:07:08.774Z",
       "status": "skipped",
       "episodes": 62,
-      "reason": "AniList seasons add up to 50 episodes, AnimeFillerList lists 62"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "hikaru-no-go",
@@ -2168,26 +2168,26 @@
     {
       "afl": "initial-d",
       "name": "Initial D",
-      "checkedAt": "2026-11-24T18:14:25.781Z",
+      "checkedAt": "2026-12-07T23:07:18.721Z",
       "status": "skipped",
       "episodes": 82,
-      "reason": "AniList seasons add up to 39 episodes, AnimeFillerList lists 82"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "initial-d-extra-stage",
       "name": "Initial D Extra Stage",
-      "checkedAt": "2026-11-24T18:14:28.206Z",
+      "checkedAt": "2026-12-07T23:07:28.749Z",
       "status": "skipped",
       "episodes": 2,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "initial-d-extra-stage-2",
       "name": "Initial D Extra Stage 2",
-      "checkedAt": "2026-11-24T18:14:33.793Z",
+      "checkedAt": "2026-12-07T23:07:38.726Z",
       "status": "skipped",
       "episodes": 1,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "initial-d-third-stage",
@@ -2317,10 +2317,10 @@
     {
       "afl": "jojos-biarre-adenture-ova",
       "name": "JoJo's Bizarre Adventure (1993)",
-      "checkedAt": "2026-11-24T18:14:46.124Z",
+      "checkedAt": "2026-12-07T23:07:48.713Z",
       "status": "skipped",
       "episodes": 13,
-      "reason": "already matched to AnimeFillerList \"JoJo's Bizarre Adventure\""
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "jujutsu-kaisen",
@@ -2333,26 +2333,26 @@
     {
       "afl": "jujutsu-kaisen-0-movie",
       "name": "Jujutsu Kaisen 0",
-      "checkedAt": "2026-11-24T18:14:53.759Z",
+      "checkedAt": "2026-12-07T23:07:58.715Z",
       "status": "skipped",
       "episodes": 1,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "k",
       "name": "K (K Project)",
-      "checkedAt": "2026-11-24T18:15:06.071Z",
+      "checkedAt": "2026-12-07T23:08:08.713Z",
       "status": "skipped",
       "episodes": 26,
-      "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 26"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "k-seven-stories",
       "name": "K: Seven Stories",
-      "checkedAt": "2026-11-24T18:15:13.803Z",
+      "checkedAt": "2026-12-07T23:08:18.776Z",
       "status": "skipped",
       "episodes": 6,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "kabaneri-iron-fortress",
@@ -2424,15 +2424,15 @@
     {
       "afl": "kamisama-kiss",
       "name": "Kamisama Kiss (Kamisama Hajimemashita)",
-      "checkedAt": "2026-11-24T18:15:26.189Z",
+      "checkedAt": "2026-12-07T23:08:28.909Z",
       "status": "skipped",
       "episodes": 30,
-      "reason": "AniList seasons add up to 25 episodes, AnimeFillerList lists 30"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "kenIchi-mightiest-disciple",
       "name": "KenIchi: The Mightiest Disciple",
-      "checkedAt": "2026-11-24T18:15:33.654Z",
+      "checkedAt": "2026-12-07T23:08:38.738Z",
       "status": "skipped",
       "episodes": 11,
       "reason": "episode numbers are not a clean 1…n list"
@@ -2440,10 +2440,10 @@
     {
       "afl": "kill-la-kill",
       "name": "KILL la KILL",
-      "checkedAt": "2026-11-24T18:15:43.834Z",
+      "checkedAt": "2026-12-07T23:08:48.748Z",
       "status": "skipped",
       "episodes": 25,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 25"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "killing-bites",
@@ -2465,10 +2465,10 @@
     {
       "afl": "kingdom",
       "name": "Kingdom",
-      "checkedAt": "2026-11-24T18:16:05.908Z",
+      "checkedAt": "2026-12-07T23:08:58.755Z",
       "status": "skipped",
       "episodes": 104,
-      "reason": "AniList seasons add up to 129 episodes, AnimeFillerList lists 104"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "kirby-right-back-ya",
@@ -2507,10 +2507,10 @@
     {
       "afl": "kizumonogatari",
       "name": "Kizumonogatari",
-      "checkedAt": "2026-11-24T18:16:08.305Z",
+      "checkedAt": "2026-12-07T23:09:08.758Z",
       "status": "skipped",
       "episodes": 3,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "komi-cant-communicate",
@@ -2728,10 +2728,10 @@
     {
       "afl": "maken-ki-battling-venus",
       "name": "Maken-ki! Battling Venus (Maken-ki!)",
-      "checkedAt": "2026-11-24T18:16:26.190Z",
+      "checkedAt": "2026-12-07T23:09:18.745Z",
       "status": "skipped",
       "episodes": 22,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 22"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "masamune-kuns-revenge",
@@ -2753,10 +2753,10 @@
     {
       "afl": "mashle-magic-and-muscles",
       "name": "MASHLE: MAGIC AND MUSCLES",
-      "checkedAt": "2026-11-24T18:16:33.890Z",
+      "checkedAt": "2026-12-07T23:09:28.783Z",
       "status": "skipped",
       "episodes": 25,
-      "reason": "AniList has no episode count for 177704"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "mf-ghost",
@@ -2795,10 +2795,10 @@
     {
       "afl": "miss-kobayashis-dragon-maid",
       "name": "Miss Kobayashi's Dragon Maid",
-      "checkedAt": "2026-11-24T18:16:53.785Z",
+      "checkedAt": "2026-12-07T23:09:38.783Z",
       "status": "skipped",
       "episodes": 20,
-      "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 20"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "mob-psycho-100",
@@ -2847,18 +2847,18 @@
     {
       "afl": "monogatari-series",
       "name": "Monogatari",
-      "checkedAt": "2026-11-24T18:17:28.285Z",
+      "checkedAt": "2026-12-07T23:09:48.916Z",
       "status": "skipped",
       "episodes": 100,
-      "reason": "already matched to AnimeFillerList \"Tsukimonogatari\""
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "monogatari-series-second-season",
       "name": "Monogatari Series Second Season",
-      "checkedAt": "2026-11-24T18:17:30.684Z",
+      "checkedAt": "2026-12-07T23:09:58.813Z",
       "status": "skipped",
       "episodes": 23,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 23"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "monster",
@@ -2925,10 +2925,10 @@
     {
       "afl": "my-hero-academia-vigilantes",
       "name": "My Hero Academia: Vigilantes (Vigilante: Boku no Hero Academia Illegals)",
-      "checkedAt": "2026-11-24T18:17:36.104Z",
+      "checkedAt": "2026-12-07T23:10:08.824Z",
       "status": "skipped",
       "episodes": 2,
-      "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 2"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "my-next-life-villainess-all-routes-lead-doom",
@@ -3178,7 +3178,7 @@
     {
       "afl": "one-piece-log-fish-man-island-saga",
       "name": "One Piece Log: Fish-Man Island Saga",
-      "checkedAt": "2026-11-24T18:18:13.865Z",
+      "checkedAt": "2026-12-07T23:10:18.926Z",
       "status": "skipped",
       "episodes": 6,
       "reason": "AniList seasons add up to 21 episodes, AnimeFillerList lists 6"
@@ -3246,7 +3246,7 @@
     {
       "afl": "ouran-high-school-host-club",
       "name": "Ouran High School Host Club",
-      "checkedAt": "2026-11-24T18:18:23.865Z",
+      "checkedAt": "2026-12-07T23:10:28.897Z",
       "status": "skipped",
       "episodes": 24,
       "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 24"
@@ -3254,7 +3254,7 @@
     {
       "afl": "outlaw-star",
       "name": "Outlaw Star",
-      "checkedAt": "2026-11-24T18:18:33.869Z",
+      "checkedAt": "2026-12-07T23:10:38.949Z",
       "status": "skipped",
       "episodes": 26,
       "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 26"
@@ -3297,7 +3297,7 @@
     {
       "afl": "owarimonogatari",
       "name": "Owarimonogatari",
-      "checkedAt": "2026-11-24T18:18:43.867Z",
+      "checkedAt": "2026-12-07T23:11:01.079Z",
       "status": "skipped",
       "episodes": 9,
       "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 9"
@@ -3356,15 +3356,15 @@
     {
       "afl": "pokemon",
       "name": "Pokémon",
-      "checkedAt": "2026-11-24T18:18:53.831Z",
+      "checkedAt": "2026-12-07T23:11:03.386Z",
       "status": "skipped",
-      "episodes": 1144,
-      "reason": "AniList seasons add up to 8 episodes, AnimeFillerList lists 1144"
+      "episodes": 1161,
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "pok%C3%A9mon-advanced-generation",
       "name": "Pokémon Advanced Generation",
-      "checkedAt": "2026-11-24T18:19:03.898Z",
+      "checkedAt": "2026-12-07T23:11:08.964Z",
       "status": "skipped",
       "episodes": 191,
       "reason": "episode numbers are not a clean 1…n list"
@@ -3372,23 +3372,23 @@
     {
       "afl": "pok%C3%A9mon-diamond-and-pearl",
       "name": "Pokémon Diamond and Pearl",
-      "checkedAt": "2026-11-24T18:19:13.888Z",
+      "checkedAt": "2026-12-07T23:11:18.821Z",
       "status": "skipped",
       "episodes": 91,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "pok%C3%A9mon-origins-0",
       "name": "Pokémon Origins  (Pocket Monsters: The Origin)",
-      "checkedAt": "2026-11-24T18:19:26.247Z",
+      "checkedAt": "2026-12-07T23:11:28.849Z",
       "status": "skipped",
       "episodes": 4,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "pok%C3%A9mon-original-series",
       "name": "Pokémon: Original series",
-      "checkedAt": "2026-11-24T18:19:33.962Z",
+      "checkedAt": "2026-12-07T23:11:38.808Z",
       "status": "skipped",
       "episodes": 274,
       "reason": "episode numbers are not a clean 1…n list"
@@ -3396,26 +3396,26 @@
     {
       "afl": "prison-school",
       "name": "Prison School",
-      "checkedAt": "2026-11-24T18:19:43.877Z",
+      "checkedAt": "2026-12-07T23:11:48.852Z",
       "status": "skipped",
       "episodes": 13,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 13"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "project-arms",
       "name": "Project ARMS (ARMS)",
-      "checkedAt": "2026-11-24T18:19:56.264Z",
+      "checkedAt": "2026-12-07T23:11:58.898Z",
       "status": "skipped",
       "episodes": 53,
-      "reason": "AniList seasons add up to 52 episodes, AnimeFillerList lists 53"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "psycho-pass",
       "name": "PSYCHO-PASS",
-      "checkedAt": "2026-11-24T18:20:03.915Z",
+      "checkedAt": "2026-12-07T23:12:08.842Z",
       "status": "skipped",
       "episodes": 44,
-      "reason": "AniList seasons add up to 33 episodes, AnimeFillerList lists 44"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "blue-period",
@@ -3427,18 +3427,18 @@
     {
       "afl": "food-wars-third-plate-1",
       "name": "Psycho-Pass: Extended Edition",
-      "checkedAt": "2026-11-24T18:20:13.874Z",
+      "checkedAt": "2026-12-07T23:12:18.926Z",
       "status": "skipped",
       "episodes": 11,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "super-dragon-ball-heroes",
       "name": "PSYCHO-PASS: Sinners of the System",
-      "checkedAt": "2026-11-24T18:20:23.824Z",
+      "checkedAt": "2026-12-07T23:12:28.847Z",
       "status": "skipped",
       "episodes": 3,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "puella-magi-madoka-magica",
@@ -3544,10 +3544,10 @@
     {
       "afl": "miraculous-ladybug",
       "name": "Rebuild of Evangelion",
-      "checkedAt": "2026-11-24T18:20:33.924Z",
+      "checkedAt": "2026-12-07T23:12:38.938Z",
       "status": "skipped",
       "episodes": 4,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "record-ragnarok",
@@ -3586,10 +3586,10 @@
     {
       "afl": "relife",
       "name": "ReLIFE",
-      "checkedAt": "2026-11-24T18:20:43.906Z",
+      "checkedAt": "2026-12-07T23:12:48.881Z",
       "status": "skipped",
       "episodes": 17,
-      "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 17"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "rent-girlfriend",
@@ -3640,10 +3640,10 @@
     {
       "afl": "ron-kamonohashis-forbidden-deductions",
       "name": "Ron Kamonohashi's Forbidden Deductions (Kamonohashi Ron no Kindan Suiri)",
-      "checkedAt": "2026-11-24T18:20:56.328Z",
+      "checkedAt": "2026-12-07T23:12:58.897Z",
       "status": "skipped",
       "episodes": 18,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 18"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "rosario-vampire",
@@ -3696,10 +3696,10 @@
     {
       "afl": "rwby",
       "name": "RWBY",
-      "checkedAt": "2026-11-24T18:21:03.984Z",
+      "checkedAt": "2026-12-07T23:13:08.925Z",
       "status": "skipped",
       "episodes": 40,
-      "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 40"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "yakusoku-no-neverland",
@@ -3814,7 +3814,7 @@
     {
       "afl": "school-days",
       "name": "School Rumble",
-      "checkedAt": "2026-11-24T18:21:13.771Z",
+      "checkedAt": "2026-12-07T23:13:18.855Z",
       "status": "skipped",
       "episodes": 2,
       "reason": "episode numbers are not a clean 1…n list"
@@ -3822,18 +3822,18 @@
     {
       "afl": "orient",
       "name": "School Rumble: Extra Class",
-      "checkedAt": "2026-11-24T18:21:23.974Z",
+      "checkedAt": "2026-12-07T23:13:28.874Z",
       "status": "skipped",
       "episodes": 2,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "seraph-end",
       "name": "Seraph of the End: Vampire Reign (Owari no Seraph)",
-      "checkedAt": "2026-11-24T18:21:38.685Z",
+      "checkedAt": "2026-12-07T23:13:38.874Z",
       "status": "skipped",
       "episodes": 25,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 25"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "serial-experiments-lain",
@@ -3918,7 +3918,7 @@
     {
       "afl": "shugo-chara",
       "name": "Shugo Chara",
-      "checkedAt": "2026-11-24T18:21:43.711Z",
+      "checkedAt": "2026-12-07T23:13:48.862Z",
       "status": "skipped",
       "episodes": 127,
       "reason": "episode numbers are not a clean 1…n list"
@@ -3956,10 +3956,10 @@
     {
       "afl": "sket-dance",
       "name": "SKET Dance",
-      "checkedAt": "2026-11-24T18:21:53.936Z",
+      "checkedAt": "2026-12-07T23:13:59.070Z",
       "status": "skipped",
       "episodes": 54,
-      "reason": "AniList seasons add up to 77 episodes, AnimeFillerList lists 54"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "skip-beat",
@@ -4023,10 +4023,10 @@
     {
       "afl": "soul-hunter",
       "name": "Soul Hunter (Hoshin Engi)",
-      "checkedAt": "2026-11-24T18:22:04.322Z",
+      "checkedAt": "2026-12-07T23:14:08.894Z",
       "status": "skipped",
       "episodes": 26,
-      "reason": "already matched to AnimeFillerList \"Hakyu Hoshin Engi\""
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "space-cobra",
@@ -4073,10 +4073,10 @@
     {
       "afl": "steinsgate",
       "name": "Steins;Gate",
-      "checkedAt": "2026-11-24T18:22:13.964Z",
+      "checkedAt": "2026-12-07T23:14:18.913Z",
       "status": "skipped",
       "episodes": 25,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 25"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "steins-gate-0",
@@ -4098,18 +4098,18 @@
     {
       "afl": "summertime-render",
       "name": "Summer Time Rendering",
-      "checkedAt": "2026-11-24T18:22:23.943Z",
+      "checkedAt": "2026-12-07T23:14:28.946Z",
       "status": "skipped",
       "episodes": 12,
-      "reason": "AniList seasons add up to 25 episodes, AnimeFillerList lists 12"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "dragon-ball-heroes",
       "name": "Super Dragon Ball Heroes",
-      "checkedAt": "2026-11-24T18:22:33.990Z",
+      "checkedAt": "2026-12-07T23:14:38.987Z",
       "status": "skipped",
       "episodes": 40,
-      "reason": "AniList seasons add up to 56 episodes, AnimeFillerList lists 40"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "sword-art-online",
@@ -4273,10 +4273,10 @@
     {
       "afl": "future-diary",
       "name": "The Future Diary (Mirai Nikki)",
-      "checkedAt": "2026-11-24T18:22:46.292Z",
+      "checkedAt": "2026-12-07T23:14:48.912Z",
       "status": "skipped",
       "episodes": 27,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 27"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "god-high-school",
@@ -4339,7 +4339,7 @@
     {
       "afl": "prince-tennis-0",
       "name": "The Prince of Tennis (Tenisu no Ōjisama)",
-      "checkedAt": "2026-11-24T18:22:53.741Z",
+      "checkedAt": "2026-12-07T23:14:58.911Z",
       "status": "skipped",
       "episodes": 177,
       "reason": "episode numbers are not a clean 1…n list"
@@ -4412,26 +4412,26 @@
     {
       "afl": "chrono-crusade",
       "name": "Thus Spoke Rohan Kishibe",
-      "checkedAt": "2026-11-24T18:23:03.969Z",
+      "checkedAt": "2026-12-07T23:15:08.926Z",
       "status": "skipped",
       "episodes": 4,
-      "reason": "no AniList TV series found"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "love-ru",
       "name": "To Love Ru",
-      "checkedAt": "2026-11-24T18:23:13.899Z",
+      "checkedAt": "2026-12-07T23:15:18.956Z",
       "status": "skipped",
       "episodes": 38,
-      "reason": "AniList seasons add up to 26 episodes, AnimeFillerList lists 38"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "love-ru-darkness",
       "name": "To Love Ru: Darkness",
-      "checkedAt": "2026-11-24T18:23:24.307Z",
+      "checkedAt": "2026-12-07T23:15:28.940Z",
       "status": "skipped",
       "episodes": 26,
-      "reason": "AniList seasons add up to 24 episodes, AnimeFillerList lists 26"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "abandoned-sacred-beasts",
@@ -4453,10 +4453,10 @@
     {
       "afl": "your-eternity",
       "name": "To Your Eternity (Fumetsu no Anata e)",
-      "checkedAt": "2026-11-24T18:23:36.361Z",
+      "checkedAt": "2026-12-07T23:15:38.946Z",
       "status": "skipped",
       "episodes": 21,
-      "reason": "AniList seasons add up to 40 episodes, AnimeFillerList lists 21"
+      "reason": "AniList lookup failed: AniList error: The AniList API has been temporarily disabled due to severe stability issues."
     },
     {
       "afl": "tokyo-ghoul",
@@ -4612,7 +4612,7 @@
     {
       "afl": "urusei-yatsura",
       "name": "Urusei Yatsura (1981)",
-      "checkedAt": "2026-11-24T18:23:57.162Z",
+      "checkedAt": "2026-12-07T23:15:51.593Z",
       "status": "skipped",
       "episodes": 167,
       "reason": "AniList seasons add up to 195 episodes, AnimeFillerList lists 167"
@@ -4651,7 +4651,7 @@
     {
       "afl": "we-never-learn-bokuben",
       "name": "We Never Learn!: BOKUBEN (Bokutachi wa Benkyou ga Dekinai)",
-      "checkedAt": "2026-11-24T18:24:06.288Z",
+      "checkedAt": "2026-12-07T23:16:01.572Z",
       "status": "skipped",
       "episodes": 17,
       "reason": "AniList seasons add up to 13 episodes, AnimeFillerList lists 17"
@@ -4718,7 +4718,7 @@
     {
       "afl": "yowamushi-pedal",
       "name": "Yowamushi Pedal",
-      "checkedAt": "2026-11-24T18:24:13.923Z",
+      "checkedAt": "2026-12-07T23:16:09.056Z",
       "status": "skipped",
       "episodes": 14,
       "reason": "AniList seasons add up to 38 episodes, AnimeFillerList lists 14"
@@ -4751,7 +4751,7 @@
     {
       "afl": "yu-gi-oh-5ds",
       "name": "Yu-Gi-Oh! 5D's",
-      "checkedAt": "2026-11-24T18:24:23.934Z",
+      "checkedAt": "2026-12-07T23:16:19.000Z",
       "status": "skipped",
       "episodes": 154,
       "reason": "episode numbers are not a clean 1…n list"
@@ -4759,7 +4759,7 @@
     {
       "afl": "yu-gi-oh-arc-v",
       "name": "Yu-Gi-Oh! ARC-V",
-      "checkedAt": "2026-11-24T18:24:34.031Z",
+      "checkedAt": "2026-12-07T23:16:29.108Z",
       "status": "skipped",
       "episodes": 20,
       "reason": "AniList seasons add up to 148 episodes, AnimeFillerList lists 20"
@@ -4807,7 +4807,7 @@
     {
       "afl": "yu-gi-oh-sevens",
       "name": "Yu-Gi-Oh! SEVENS",
-      "checkedAt": "2026-11-24T18:24:44.008Z",
+      "checkedAt": "2026-12-07T23:16:39.081Z",
       "status": "skipped",
       "episodes": 4,
       "reason": "AniList seasons add up to 92 episodes, AnimeFillerList lists 4"
@@ -4815,7 +4815,7 @@
     {
       "afl": "yu-gi-oh-vrains",
       "name": "Yu-Gi-Oh! VRAINS",
-      "checkedAt": "2026-11-24T18:24:54.052Z",
+      "checkedAt": "2026-12-07T23:16:49.097Z",
       "status": "skipped",
       "episodes": 56,
       "reason": "AniList seasons add up to 120 episodes, AnimeFillerList lists 56"
@@ -4823,7 +4823,7 @@
     {
       "afl": "yu-gi-oh-zexal",
       "name": "Yu-Gi-Oh! Zexal",
-      "checkedAt": "2026-11-24T18:25:03.993Z",
+      "checkedAt": "2026-12-07T23:16:58.953Z",
       "status": "skipped",
       "episodes": 124,
       "reason": "episode numbers are not a clean 1…n list"
@@ -4865,7 +4865,7 @@
     {
       "afl": "zom-100-bucket-list-dead",
       "name": "Zom 100: Bucket List of the Dead",
-      "checkedAt": "2026-11-24T18:25:14.127Z",
+      "checkedAt": "2026-12-07T23:17:09.158Z",
       "status": "skipped",
       "episodes": 9,
       "reason": "AniList seasons add up to 12 episodes, AnimeFillerList lists 9"

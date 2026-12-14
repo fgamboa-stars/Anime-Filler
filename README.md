@@ -97,6 +97,7 @@ Anime-Filler/
 - [Importing data](docs/IMPORTING_DATA.md): add a new anime from a CSV
 - [Deployment](docs/DEPLOYMENT.md): ship to Vercel for free
 - [Supabase](docs/SUPABASE.md): the database, the weekly sync and how to rotate its token
+- [Episode classifier](classifier/README.md): optional separate service that predicts classifications for newly imported episodes
 
 ## Deployment
 
