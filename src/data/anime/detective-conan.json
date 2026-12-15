@@ -7,9 +7,9 @@
     "Case Closed",
     "Meitantei Conan"
   ],
-  "totalEpisodes": 1222,
+  "totalEpisodes": 1225,
   "source": "Classifications compiled from AnimeFillerList.com. Mostly standalone cases, so episodes are grouped in blocks of 100",
-  "updatedAt": "2026-11-24T02:48:22.356Z",
+  "updatedAt": "2026-12-15T07:06:02.478Z",
   "episodes": [
     {
       "number": 1,
@@ -7340,6 +7340,24 @@
     {
       "number": 1222,
       "title": "Mystery of the Rare Book Library",
+      "type": "FILLER",
+      "arc": "Episodes 1201–1300"
+    },
+    {
+      "number": 1223,
+      "title": "A Challenge from Conan Edogawa: Murder on Misohito Island (Inciting Incident)",
+      "type": "FILLER",
+      "arc": "Episodes 1201–1300"
+    },
+    {
+      "number": 1224,
+      "title": "A Challenge from Conan Edogawa: Murder on Misohito Island (The Investigation)",
+      "type": "FILLER",
+      "arc": "Episodes 1201–1300"
+    },
+    {
+      "number": 1225,
+      "title": "A Challenge from Conan Edogawa: Murder on Misohito Island (The Resolution)",
       "type": "FILLER",
       "arc": "Episodes 1201–1300"
     }
